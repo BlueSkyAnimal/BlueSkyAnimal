@@ -28,7 +28,7 @@ SwiftUIを用いたアプリ開発を中心に、ちょくちょくReactでWeb�
 <a href="./projects/twitch-notify.md"><img width="49%" src="./assets/cards/twitch-notify.png" alt="TwitchNotify　2024.01–08　配信開始とタイトル変更をMacやiPhoneに通知"></a> <a href="./projects/keep-motivation.md"><img width="49%" src="./assets/cards/keep-motivation.png" alt="KeepMotivation　2026.03　ユーザの大目標からタスクを自動で細分化し、達成を支援"></a>
 
 <details>
-<summary>ほかの作品（14件）</summary>
+<summary>ほかの作品</summary>
 
 **GalleryPick**　2024.08  
 好きな画像をBase64でまとめていたところから始めて、見たい作品を自分好みの画面で開けるWebアプリを試作しました。
@@ -60,10 +60,10 @@ Macの画面に常駐し、時刻や今後のタスクを見やすく管理で�
 
 <a href="./projects/kbs-members.md"><img width="49%" src="./assets/cards/kbs-members.png" alt="KBS Members　2026.08〜開発中　局室の鍵管理・部屋の予約スケジュール管理・資料閲覧"></a> <a href="./projects/kbs-downloader.md"><img width="49%" src="./assets/cards/kbs-downloader.png" alt="KBS Downloader　2026.12〜開発中　ブラウザで動画を保存する局員向けのWebアプリ"></a>
 
-## そのほかの制作・試作
+## そのほかの制作
 
 <details>
-<summary>学校の行事・コンテストで（3件）</summary>
+<summary>学校の行事・コンテストで</summary>
 
 **BingoNumeric**　2024.11  
 高校の行事で使ったビンゴ用のルーレットです。抽選した番号の履歴もモニターに視覚的に表示するようになっています。
@@ -78,7 +78,7 @@ Macの画面に常駐し、時刻や今後のタスクを見やすく管理で�
 </details>
 
 <details>
-<summary>放送局での活動やプレゼンテーションなどの発表に使うツール（7件）</summary>
+<summary>放送局での活動やプレゼンテーションなどの発表に使うツール</summary>
 
 **Cough**　2026.11〜開発中  
 Macのマイク入力レベルをiPhoneから操作できるユーティリティアプリ。反映までの遅延を少なくするために、使用する技術の選定や実装手法を工夫しています。
@@ -97,7 +97,7 @@ Macから離れた場所でプレゼン資料やスライドを送りたい時�
 </details>
 
 <details>
-<summary>アプリを作るときに何度も使うもの（6件）</summary>
+<summary>アプリを作るときに何度も使うもの</summary>
 
 **[SwiftClock](https://github.com/BlueSkyAnimal/SwiftClock)**　2023.08–09  
 文字盤、数字、針の見た目を変えられる、SwiftUIで実装したアナログ時計です。
