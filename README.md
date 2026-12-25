@@ -5,6 +5,21 @@
   </picture>
 </p>
 
+## 自己紹介
+
+中学生の頃からSwiftを独学している大学生です。普段使っているアプリを、自分好みのデザインでMacやiPhoneから使いたくて、SwiftUIで一から作ってきました。
+
+最近は、家族や友達、大学の放送局の仲間に使ってもらいながら、何が不便だったのかを聞いて作り直すことも増えました。
+
+## 技術スタック
+
+<table>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/Swift.svg" alt="Swift"></td><td><strong>Swift</strong><br>SwiftUIでiOS・macOSアプリを、VaporでAPIやプッシュ通知のサーバーを開発。</td></tr>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/TypeScript.svg" alt="TypeScript"></td><td><strong>TypeScript</strong><br>KBS Downloaderで、ブラウザから動画と音声を扱う処理を実装。</td></tr>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/JavaScript.svg" alt="JavaScript"></td><td><strong>JavaScript</strong><br>Reactで「夢中主義」のイベント受付画面や参加者パスポートを制作。</td></tr>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/Python-Dark.svg" alt="Python"></td><td><strong>Python</strong><br>インコの餌やり記録を家族で共有するWebアプリのサーバーを実装。</td></tr>
+</table>
+
 ## チームで
 
 <a href="./projects/bloom.md"><img width="49%" src="./assets/cards/bloom.png" alt="Bloom　2026.10　一緒に過ごした時間に応じてプロフィールを段階的に公開"></a> <a href="./projects/mimamori.md"><img width="49%" src="./assets/cards/mimamori.png" alt="MimamoriCamera　2026.05–12　見守りカメラのiOSアプリとVaporのAPIサーバー"></a>
