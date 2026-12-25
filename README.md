@@ -7,17 +7,16 @@
 
 ## 自己紹介
 
-中学生の頃からSwiftを独学している大学生です。普段使っているアプリを、自分好みのデザインでMacやiPhoneから使いたくて、SwiftUIで一から作ってきました。
-
-最近は、家族や友達、大学の放送局の仲間に使ってもらいながら、何が不便だったのかを聞いて作り直すことも増えました。
+大阪住みの大学2年生です。中学生の頃からSwiftを独学で学んでいます！
+SwiftUIを用いたアプリ開発を中心に、ちょくちょくReactでWebアプリを作成したりしています。
+最近はネットワークやセキュリティの分野にも興味があり、学んでいる最中です。
 
 ## 技術スタック
 
 <table>
-<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/Swift.svg" alt="Swift"></td><td><strong>Swift</strong><br>SwiftUIでiOS・macOSアプリを、VaporでAPIやプッシュ通知のサーバーを開発。</td></tr>
-<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/TypeScript.svg" alt="TypeScript"></td><td><strong>TypeScript</strong><br>KBS Downloaderで、ブラウザから動画と音声を扱う処理を実装。</td></tr>
-<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/JavaScript.svg" alt="JavaScript"></td><td><strong>JavaScript</strong><br>Reactで「夢中主義」のイベント受付画面や参加者パスポートを制作。</td></tr>
-<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/Python-Dark.svg" alt="Python"></td><td><strong>Python</strong><br>インコの餌やり記録を家族で共有するWebアプリのサーバーを実装。</td></tr>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/Swift.svg" alt="Swift"></td><td><strong>Swift</strong><br>私が一番力を入れている言語です！SwiftUIを使ってiOS・macOSアプリを開発したり、VaporでAPNS用のサーバを建てたりしています。</td></tr>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/TypeScript.svg" alt="TypeScript"></td><td><strong>TypeScript</strong><br>Reactを用いた開発でよく使用しています。</td></tr>
+<tr><td align="center" width="64"><img width="44" height="44" src="./assets/stack/Python-Dark.svg" alt="Python"></td><td><strong>Python</strong><br>サーバを建てたりするのに使用しています。また大学では、機械学習やデータ分析を学ぶ際に使用しています。</td></tr>
 </table>
 
 ## チームで
