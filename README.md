@@ -21,11 +21,11 @@ SwiftUIを用いたアプリ開発を中心に、ちょくちょくReactでWeb�
 
 ## チームで
 
-<a href="./projects/bloom.md"><img width="49%" src="./assets/cards/bloom.png" alt="Bloom　2026.10　一緒に過ごした時間に応じてプロフィールを段階的に公開"></a> <a href="./projects/mimamori.md"><img width="49%" src="./assets/cards/mimamori.png" alt="MimamoriCamera　2026.05–12　見守りカメラのiOSアプリとVaporのAPIサーバー"></a>
+<a href="./projects/bloom.md"><img width="49%" src="./assets/cards/bloom.png" alt="Bloom　2026.10　一緒に過ごした時間に応じてプロフィールを段階的に公開"></a> <a href="./projects/mimamori.md"><img width="49%" src="./assets/cards/mimamori.png" alt="MimamoriCamera　2026.05–12　大学内のチーム開発で開発中のシステム"></a>
 
 ## 自分の欲しかったもの
 
-<a href="./projects/twitch-notify.md"><img width="49%" src="./assets/cards/twitch-notify.png" alt="TwitchNotify　2024.01–08　配信開始とタイトル変更をMacやiPhoneに通知"></a> <a href="./projects/keep-motivation.md"><img width="49%" src="./assets/cards/keep-motivation.png" alt="KeepMotivation　2026.03　目標ごとのタスクとメモを管理するアプリの試作"></a>
+<a href="./projects/twitch-notify.md"><img width="49%" src="./assets/cards/twitch-notify.png" alt="TwitchNotify　2024.01–08　配信開始とタイトル変更をMacやiPhoneに通知"></a> <a href="./projects/keep-motivation.md"><img width="49%" src="./assets/cards/keep-motivation.png" alt="KeepMotivation　2026.03　ユーザの大目標からタスクを自動で細分化し、達成を支援"></a>
 
 <details>
 <summary>ほかの作品（14件）</summary>
@@ -33,56 +33,30 @@ SwiftUIを用いたアプリ開発を中心に、ちょくちょくReactでWeb�
 **GalleryPick**　2024.08  
 好きな画像をBase64でまとめていたところから始めて、見たい作品を自分好みの画面で開けるWebアプリを試作しました。
 
-**N予備校の動画プレイヤー**　高校時代  
-授業でつまずいた箇所に戻りやすくしたくて、高校時代にSwiftUIで動画視聴まで実装しました。メモとオフライン再生は構想です。
+**N予備校（現ZEN Study）用の動画プレイヤー**　高校時代  
+授業でつまずいた箇所に戻りやすくしたくて、授業で使用していたウェブアプリを参考に、高校時代にSwiftUIでネイティブアプリとして実装しました。
+授業内容に応じてメモを取れるようにしたり、授業動画をオフラインで見れる機能の実装を構想していました。
+一方で、自分自身のモチベーションと技術が不足していたことにより、結果としては開発は途中でストップしています。
 
 **School**　2026.06  
-授業ごとのお知らせ、配布資料、課題をまとめて見るアプリ。実際のAPIを使う部分と試作用の画面があります。
-
-**SpeakingTestNotes**　2026.07  
-英語のスピーキング練習で、話題ごとに原稿や想定質問を整理。日本語から英語の原稿を作る処理も試しました。
-
-**Transportation**　2025.04  
-路線や駅を選び、列車の位置と発車までの残り時間を確認するアプリです。
-
-**LookAroundNavigator**　2026.06  
-移動経路に沿って、MapKitの周辺画像を順番に見る試作です。
-
-**NaviAndMusic**　2026.11–12  
-車載向けの音楽ライブラリ。画面幅に応じて、タブとサイドバーを切り替えます。
-
-**ActivityMeter**　2023.08–09  
-端末の状態と再生中の曲を表示し、音楽を操作できる画面を作りました。
-
-**LyricsPlayer**　2026.04  
-MusicKitで曲を検索する音楽プレイヤーの試作です。
-
-**PriceLookup**　2026.03–04  
-バーコードを読み取り、商品情報と税込価格を表示するアプリです。
+Google Classroom APIを使用して、授業ごとのお知らせ、配布資料、課題をまとめて見れるようにしたアプリです。
+既存のGoogle Classroomを使う中で生まれた不満点を解消することを第一の目的に、自分自身が使いやすくするために色々工夫しています。
 
 **QuickAccess**　2024.06  
-時計と、よく使うリンクを同じ画面にまとめたツールです。
-
-**SleepManager**　2024.11  
-Macのディスプレイがスリープするまでの時間を設定するツールです。
-
-**CloudKitUploader**　2024.08–12  
-ファイルを選んでCloudKitに保存し、送信履歴を見返すツールです。
-
-**Printing**　2026.10  
-ファイル一覧から詳細を開き、印刷用のQRコードを表示するクライアントの試作。オフラインのUIテストも書きました。
+Macの画面に常駐し、時刻や今後のタスクを見やすく管理できるようにしたアプリです。
+自分の通っていた高校ではオンライン授業（Zoomなど）が頻繁に行われていたことから、すぐにリンクにアクセスできるようにしたかった経緯があり開発が始まりました。
 
 </details>
 
 ## 家族のために
 
-<a href="./projects/breeding-diary.md"><img width="49%" src="./assets/cards/breeding-diary.png" alt="BreedingDiary　2024.07　インコのごはんと水の交換記録を家族で共有"></a> <a href="./projects/matsubara-raccoon.md"><img width="49%" src="./assets/cards/matsubara-raccoon.png" alt="松原ラクーンドッグ　2026.03　チームのWebサイトと入会申込のLINE通知"></a>
+<a href="./projects/breeding-diary.md"><img width="49%" src="./assets/cards/breeding-diary.png" alt="BreedingDiary　2024.07　ペットのお世話の状況を家族で共有"></a> <a href="./projects/matsubara-raccoon.md"><img width="49%" src="./assets/cards/matsubara-raccoon.png" alt="松原ラクーンドッグ　2024.12　クラブチームのWebサイト作成と入会申込LINE通知システムの開発"></a>
 
 ## 友達のために
 
-<a href="./projects/realize.md"><img width="49%" src="./assets/cards/realize.png" alt="夢中主義　2026.11　イベントの受付・ポイント管理参加者パスポートと運営画面"></a> <a href="./projects/yume-type.md"><img width="49%" src="./assets/cards/yume-type.png" alt="夢TYPE診断　2026.11　30問の診断と運営向けの結果画像管理"></a>
+<a href="./projects/realize.md"><img width="49%" src="./assets/cards/realize.png" alt="夢中主義　2026.11　イベント当日に使用するウェブアプリの開発"></a> <a href="./projects/yume-type.md"><img width="49%" src="./assets/cards/yume-type.png" alt="夢TYPE診断　2026.11　イベント当日に使用するオリジナル診断ウェブアプリの開発"></a>
 
-## 所属するクラブ（放送局）のために
+## 所属するクラブ（近畿大学附属施設近畿大学放送局）のために
 
 <a href="./projects/kbs-members.md"><img width="49%" src="./assets/cards/kbs-members.png" alt="KBS Members　2026.08〜開発中　局室の鍵管理・部屋の予約スケジュール管理・資料閲覧"></a> <a href="./projects/kbs-downloader.md"><img width="49%" src="./assets/cards/kbs-downloader.png" alt="KBS Downloader　2026.12〜開発中　ブラウザで動画を保存する局員向けのWebアプリ"></a>
 
@@ -92,71 +66,33 @@ Macのディスプレイがスリープするまでの時間を設定するツ�
 <summary>学校の行事・コンテストで（3件）</summary>
 
 **BingoNumeric**　2024.11  
-高校の行事で使ったビンゴ用ルーレット。抽選した番号の履歴もモニターに表示します。
+高校の行事で使ったビンゴ用のルーレットです。抽選した番号の履歴もモニターに視覚的に表示するようになっています。
 
 **フォトシャワー**　高校時代  
-高校の行事で、会場に写真を映すために作ったWebアプリです。
+高校の行事で、会場に参加者が画像を投稿し、また、投稿された写真をモニターでリアルタイムに映すために作ったWebアプリです。
 
 **[PrefectureMaster](https://github.com/BlueSkyAnimal/PrefectureMaster)**　2024.10  
-都道府県を地図から当てるクイズゲーム。高校のコンテストに提出しました。
+都道府県を地図から当てるクイズゲーム。高校内で開催されたコンテストで受賞しました。
+現在はメンテナンスできていないため、本リポジトリのコードでは動かない可能性があります。
 
 </details>
 
 <details>
-<summary>放送や発表に使う道具（7件）</summary>
+<summary>放送局での活動やプレゼンテーションなどの発表に使うツール（7件）</summary>
 
 **Cough**　2026.11〜開発中  
-Macのマイク入力をiPhoneから操作。つまみを動かした位置と、Macから反映の確認が届いた値を分けて扱っています。
+Macのマイク入力レベルをiPhoneから操作できるユーティリティアプリ。反映までの遅延を少なくするために、使用する技術の選定や実装手法を工夫しています。
 
 **AnnouncerPanel**　2026.07  
-天気、交通、災害、ニュースなど、放送で参照する情報をパネルにまとめました。
+今日・明日の天気や今後1週間の天気、為替と株の値動き、大学周辺の交通情報、地震・災害に関するリアルタイム速報、最新のニュースなど、放送内で参照する情報をパネルにまとめました。
+このアプリがなかったときは自分の手で放送毎に調べていたことから不便を感じて、このアプリを実装するに至りました。
 
 **StageTimer**　2026.06  
-発表チームを抽選し、選ばれたチームの発表時間をそのまま計れるタイマーです。
-
-**StreamCommander**　2026.07  
-OBSのシーンや録画状態を確認する操作パネルの試作です。
-
-**PresentationBox**　2023.12  
-スライドを編集して並べ替え、スライドショーとして表示するSwiftUIアプリです。
-
-**GridPlayer**　2026.09  
-フォルダ内の動画を格子状に並べて、まとめて再生したり再生位置を動かしたりするMac用プレイヤーです。
-
-**StudioRenderer**　2026.12  
-RealityKitでスタジオを組み、視点を回転・移動してカメラ位置を試せるようにしました。
-
-</details>
-
-<details>
-<summary>試してみたかった技術（9件）</summary>
-
-**VideoStreamer**　2026.07  
-Wi-Fi Awareでカメラ映像を端末間で送る試作。撮影と受信映像の表示にUIKitを使い、SwiftUIの画面に組み込みました。
-
-**SpatialCreator**　2026.09  
-深度のある映像や点群の描画を、MetalとSwiftUIを組み合わせて試しました。
+LT会などで使用する、発表チームをルーレットで選び、選ばれたチームの発表時間をそのまま計れるタイマーを実装したアプリです。
 
 **HandPointer**　2026.06–07  
-Visionでカメラに映る手の関節を捉えて、ポインタ操作に使う実験です。
-
-**FaceBlurring**　2026.04  
-動画から顔を検出し、その範囲をマスクしてぼかす処理を作りました。
-
-**ExtractMainColor**　2024.09  
-画像の代表色を抽出し、画像と一緒にプレビューするツールです。
-
-**YourChoice**　2025.12–2026.01  
-選択肢を選んで結果を読むゲームの試作。端末の画面サイズごとにUIを組み替えます。
-
-**PartTimeJobsSolver**　2026.02  
-連続勤務や担当回数の偏りを考慮して、シフトの割り当てを計算するPythonのプログラムです。
-
-**WebSocketClient**　2026.07  
-接続先を指定してメッセージを送受信するクライアント。地震情報の受信画面も試作しました。
-
-**DrivingManager**　2025.07  
-カスタムキーボードの中にSwiftUIの画面を組み込む方法を試しました。
+Appleの提供するVisionフレームワークを用いて、カメラに映した手の指の動きでスライドの操作ができるようにしたアプリです。
+Macから離れた場所でプレゼン資料やスライドを送りたい時、物理デバイスがない環境でもスムーズに進行できるようにしたかったことから実装しました。
 
 </details>
 
@@ -164,23 +100,13 @@ Visionでカメラに映る手の関節を捉えて、ポインタ操作に使�
 <summary>アプリを作るときに何度も使うもの（6件）</summary>
 
 **[SwiftClock](https://github.com/BlueSkyAnimal/SwiftClock)**　2023.08–09  
-文字盤、数字、針の見た目を変えられるSwiftUIのアナログ時計です。
+文字盤、数字、針の見た目を変えられる、SwiftUIで実装したアナログ時計です。
+iOSなどの時計アプリに実装されているウィジェットや、Apple Watchの文字盤をイメージして作成しています。
 
 **[Preserve](https://github.com/BlueSkyAnimal/Preserve)**　2023.09–2024.05  
-Swiftのアプリでデータの保存と読み出しを共通化したライブラリです。
+Swiftのアプリで頻繁に使用する、データの保存と読み出しを共通化したライブラリです。
 
 **[MyLibrary](https://github.com/BlueSkyAnimal/MyLibrary)**　2023.03–2024.08  
 アプリ開発で繰り返し使うビューや通信処理をまとめたSwiftパッケージです。
 
-**MyMacro**　2024.02–03  
-URLやシステム画像を扱うコードなどを、Swiftのマクロで展開する実験です。
-
-**M3U8Parser**　2024.05  
-動画配信のプレイリストを読み、映像の種類や各項目の属性を取り出すパーサーです。
-
-**MQTT**　2026.06  
-SwiftでMQTTの通信処理を組み立てたクライアントの試作です。
-
 </details>
-
-年月は手元に残っている開発記録をもとにしています。
